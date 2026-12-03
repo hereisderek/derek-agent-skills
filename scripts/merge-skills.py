@@ -98,6 +98,12 @@ SKILL_SPECS = [
         "file": "skills/interaction-driven-animation/SKILL.md",
         "command": "/derek-skills:interaction-driven-animation",
     },
+    {
+        "category": "Part 3: Mobile, Device Testing & Animation",
+        "anchor": "ui-design-skills",
+        "file": "skills/ui-design-skills/SKILL.md",
+        "command": "/derek-skills:ui-design-skills",
+    },
     # Part 4: Philipp Lackner (PL) Architecture Bundle
     {
         "category": "Part 4: Philipp Lackner (PL) Architecture Bundle",

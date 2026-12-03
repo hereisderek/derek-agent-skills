@@ -39,6 +39,7 @@ When invoked via **"load derek agent skill"**, **"load derek agent skills"**, **
 | **Mobile & KMP** | `/derek-skills:adaptive-ui-checklist` | Window size classes, foldables, hinges, and dual-pane ergonomics | [`skills/adaptive-ui-checklist/SKILL.md`](skills/adaptive-ui-checklist/SKILL.md) |
 | **Mobile & KMP** | `/derek-skills:android-design-gallery-and-signing` | Material 3 component catalog and release keystore signing safety | [`skills/android-design-gallery-and-signing/SKILL.md`](skills/android-design-gallery-and-signing/SKILL.md) |
 | **Animation** | `/derek-skills:interaction-driven-animation` | 1:1 gesture tracking, physics springs, and momentum flings | [`skills/interaction-driven-animation/SKILL.md`](skills/interaction-driven-animation/SKILL.md) |
+| **Design & UI** | `/derek-skills:ui-design-skills` | Which UI/design/motion skill to use (unslop, impeccable, taste, Emil Kowalski, web-design-guidelines, motion-design); asks to dial motion up/down and offers a Cinetic product brief | [`skills/ui-design-skills/SKILL.md`](skills/ui-design-skills/SKILL.md) |
 | **Architecture** | `/derek-skills:pl-coding-skills-bundle` | Philipp Lackner 21-skill architecture bundle (Compose, MVI, Koin, navigation, error handling, testing) | [`skills/PL Coding Skills Bundle/SKILL.md`](skills/PL%20Coding%20Skills%20Bundle/SKILL.md) |
 | **Infrastructure** | `/derek-skills:docker-hosts` | Execute Docker/Podman workloads on container LXCs (`docker-lxc` 2028, `podman-lxc` 2029), portbridge, and Caddy reverse proxy | [`skills/docker-hosts/SKILL.md`](skills/docker-hosts/SKILL.md) |
 
@@ -59,6 +60,10 @@ When loaded in a project directory, inspect the workspace and proactively sugges
 - **Detection**: Presence of `package.json`, `tsconfig.json`, `pnpm-workspace.yaml`, or `specs/`.
 - **Suggestions**:
   - If **OpenSpec (`openspec`)** is missing, offer: `npm install -g @fission-ai/openspec@latest`.
+
+### C. UI, Design and Animation Work
+- **Detection**: a UI framework in `package.json` (react, next, vue, svelte, astro, tailwind), `index.html`, Compose/SwiftUI UI, or a request about design, redesign, landing pages, animation or generic-looking UI.
+- **Suggestions**: load `skills/ui-design-skills/SKILL.md` and suggest the one or two matching skills (e.g. `unslop` to fix AI-looking UI, `impeccable` or `design-taste-frontend` for direction, `web-design-guidelines` to review, `emilkowalski/skills` and `motion-design` for animation). After the first design ask whether to dial motion up or down; when it works, ask whether to make a Cinetic product brief. If a suggested skill is missing, offer `preferred-skills install ui-design-skills`.
 
 ---
 

@@ -28,6 +28,7 @@ derek-agent-skills/
 │   ├── android-design-gallery-and-signing.md
 │   ├── android.md
 │   ├── interaction-driven-animation.md
+│   ├── ui-design-skills.md
 │   ├── multi-agent-orchestration.md
 │   ├── pl-coding-skills-bundle.md
 │   ├── preferred-skills.md
@@ -37,6 +38,7 @@ derek-agent-skills/
 │   ├── android/
 │   ├── android-design-gallery-and-signing/
 │   ├── interaction-driven-animation/
+│   ├── ui-design-skills/
 │   ├── multi-agent-orchestration/
 │   ├── PL Coding Skills Bundle/      # Git submodule -> hereisderek/pl-coding-skills-bundle
 │   └── preferred-skills/             # Preferred skills manager & catalog
