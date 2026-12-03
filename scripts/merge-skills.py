@@ -98,8 +98,29 @@ SKILL_SPECS = [
         "file": "skills/interaction-driven-animation/SKILL.md",
         "command": "/derek-skills:interaction-driven-animation",
     },
+    # Part 3B: Design Domain, Product Design Studio & Linked UI/Motion Skills
     {
-        "category": "Part 3: Mobile, Device Testing & Animation",
+        "category": "Part 3B: Design, A2UI & Product Design Studio",
+        "anchor": "design",
+        "file": "skills/design/SKILL.md",
+        "command": "/derek-skills:design",
+    },
+    {
+        "category": "Part 3B: Design, A2UI & Product Design Studio",
+        "anchor": "product-design-studio",
+        "file": "skills/design/product-design-studio/SKILL.md",
+        "command": "/derek-skills:product-design-studio",
+    },
+    {
+        "category": "Part 3B: Design, A2UI & Product Design Studio",
+        "anchor": "design-linked-skills",
+        "file": "skills/design/linked-skills/README.md",
+        "override_name": "design-linked-skills",
+        "override_desc": "Directory of linked UI, anti-slop, A2UI, brand-system, motion, Cinetic, and suggested companion skills for on-demand loading or npx installation.",
+        "command": None,
+    },
+    {
+        "category": "Part 3B: Design, A2UI & Product Design Studio",
         "anchor": "ui-design-skills",
         "file": "skills/ui-design-skills/SKILL.md",
         "command": "/derek-skills:ui-design-skills",
@@ -305,10 +326,11 @@ def main():
     lines.append("name: derek-agent-skills")
     lines.append("description: >-")
     lines.append("  Consolidated single-file edition of Derek's complete agent skills suite (derek-agent-skills).")
-    lines.append("  Merges all 32 modular engineering, workflow, infrastructure, testing, and architecture skills")
+    lines.append(f"  Merges all {len(parsed_entries)} modular engineering, workflow, design, infrastructure, testing, and architecture skills")
     lines.append("  into one self-contained reference, including Worktrunk worktrees, release CI/CD, markdown conversion,")
     lines.append("  preferred skills, multi-agent orchestration, StageDroid remote device management, Android/KMP suite,")
-    lines.append("  adaptive UI checklist, Android design gallery & signing, interaction-driven animation, Docker hosts,")
+    lines.append("  adaptive UI checklist, Android design gallery & signing, interaction-driven animation,")
+    lines.append("  Design Router & Product Design Studio (A2UI), Docker hosts,")
     lines.append("  and the complete 20-skill Philipp Lackner Android & KMP Architecture Bundle.")
     lines.append("---")
     lines.append("")
@@ -317,7 +339,7 @@ def main():
     lines.append("# Derek's Agent Skills — Consolidated Edition (`SKILL.merged.md`)")
     lines.append("")
     lines.append("> **Single-File Consolidated Edition**  ")
-    lines.append("> Merges all 32 engineering skills, infrastructure guides, and architecture references within the `derek-agent-skills` repository into one comprehensive document.  ")
+    lines.append(f"> Merges all {len(parsed_entries)} engineering skills, design workflows, infrastructure guides, and architecture references within the `derek-agent-skills` repository into one comprehensive document.  ")
     lines.append("> Every sub-skill is included **100% unabridged** with all rules, code templates, scripts, tables, and workflows fully preserved.")
     lines.append("")
     lines.append("> **Online Access & Always-Updated Upstream:**  ")

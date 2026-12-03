@@ -29,6 +29,7 @@ derek-agent-skills/
 │   ├── android.md
 │   ├── interaction-driven-animation.md
 │   ├── design.md
+│   ├── product-design-studio.md
 │   ├── ui-design-skills.md
 │   ├── multi-agent-orchestration.md
 │   ├── pl-coding-skills-bundle.md
@@ -39,6 +40,7 @@ derek-agent-skills/
 │   ├── android/
 │   ├── android-design-gallery-and-signing/
 │   ├── interaction-driven-animation/
+│   ├── design/                       # Design router, product-design-studio & linked-skills/
 │   ├── ui-design-skills/
 │   ├── multi-agent-orchestration/
 │   ├── PL Coding Skills Bundle/      # Git submodule -> hereisderek/pl-coding-skills-bundle

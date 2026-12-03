@@ -9,6 +9,8 @@ Trigger words: `/derek-agent-skills:design` (also `/derek-skills:design`), `/der
 
 Load **only the skill(s) that match the task**; do not read all of them. If a skill below is not installed, offer its install line (section 5) instead of improvising its rules from memory. These are suggestions: pick other good skills when the task calls for it and say why.
 
+> **Designing a proposed product from features & functionalities?** Use [`skills/design/product-design-studio/SKILL.md`](../design/product-design-studio/SKILL.md) (and [`skills/design/linked-skills/README.md`](../design/linked-skills/README.md)) for 3–5 single-page A2UI vibe showcases, product-aligned color palettes, mix-and-match multi-theming, and 2+ designer agent debates.
+
 ## 1. Pick by task
 
 | Task | Use first | Then / also |
