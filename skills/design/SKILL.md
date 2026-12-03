@@ -1,10 +1,10 @@
 ---
 name: design
 description: >-
-  Dedicated design router for Derek's agent skills. Routes product UI/UX creation from features and functionalities to product-design-studio (3-5 single-page A2UI vibe showcases, product-aligned color psychology, mix-and-match multi-theming, 2+ designer debate, motion dial, and Cinetic product briefs), and manages on-demand loading or npx installation suggestions for external UI, anti-slop, brand, motion, and launch-film skills.
+  Triggered by `/derek-agent-skills:design`, `/derek-skills:design`, "design router", or "design studio". Dedicated design router for Derek's agent skills. Routes product UI/UX creation from features and functionalities to product-design-studio (3-5 single-page A2UI vibe showcases, product-aligned color psychology, mix-and-match multi-theming, 2+ designer debate, motion dial, and Cinetic product briefs), and manages on-demand loading or npx installation suggestions for external UI, anti-slop, brand, motion, and launch-film skills.
 ---
 
-# Design Router (`/derek-skills:design`)
+# Design Router (`/derek-agent-skills:design`, `/derek-skills:design`)
 
 Central entry point for UI/UX design, product prototyping with **A2UI**, anti-slop visual polish, motion calibration, multi-designer critique, and product-brief films.
 

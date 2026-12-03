@@ -39,7 +39,7 @@ When invoked via **"load derek agent skill"**, **"load derek agent skills"**, **
 | **Mobile & KMP** | `/derek-skills:adaptive-ui-checklist` | Window size classes, foldables, hinges, and dual-pane ergonomics | [`skills/adaptive-ui-checklist/SKILL.md`](skills/adaptive-ui-checklist/SKILL.md) |
 | **Mobile & KMP** | `/derek-skills:android-design-gallery-and-signing` | Material 3 component catalog and release keystore signing safety | [`skills/android-design-gallery-and-signing/SKILL.md`](skills/android-design-gallery-and-signing/SKILL.md) |
 | **Animation** | `/derek-skills:interaction-driven-animation` | 1:1 gesture tracking, physics springs, and momentum flings | [`skills/interaction-driven-animation/SKILL.md`](skills/interaction-driven-animation/SKILL.md) |
-| **Design & UI** | `/derek-skills:design` | Dedicated design router: on-demand UI/motion/brief skill loader, `npx` install advisor, and domain color rules | [`skills/design/SKILL.md`](skills/design/SKILL.md) |
+| **Design & UI** | `/derek-agent-skills:design` (alias `/derek-skills:design`) | Dedicated design router: on-demand UI/motion/brief skill loader, `npx` install advisor, and domain color rules | [`skills/design/SKILL.md`](skills/design/SKILL.md) |
 | **Design & UI** | `/derek-skills:product-design-studio` | Design a proposed product from features: 3–5 single-page A2UI vibe showcases, multi-theme mixing, 2+ designer debate, motion dial & Cinetic brief | [`skills/design/product-design-studio/SKILL.md`](skills/design/product-design-studio/SKILL.md) |
 | **Design & UI** | `/derek-skills:ui-design-skills` | Quick task-to-skill lookup table for UI, anti-slop, animation, and Cinetic skills | [`skills/ui-design-skills/SKILL.md`](skills/ui-design-skills/SKILL.md) |
 | **Architecture** | `/derek-skills:pl-coding-skills-bundle` | Philipp Lackner 21-skill architecture bundle (Compose, MVI, Koin, navigation, error handling, testing) | [`skills/PL Coding Skills Bundle/SKILL.md`](skills/PL%20Coding%20Skills%20Bundle/SKILL.md) |
@@ -65,9 +65,9 @@ When loaded in a project directory, inspect the workspace and proactively sugges
 
 ### C. UI, Design and Animation Work
 - **Detection**: a UI framework in `package.json` (react, next, vue, svelte, astro, tailwind), `index.html`, Compose/SwiftUI UI, or a request about designing a proposed product, redesigning UI, landing pages, A2UI surfaces, animation, or generic-looking UI.
-- **Suggestions**:
-  - For designing a **proposed product from features & functionalities** (multiple vibe choices, A2UI, multi-theme, designer debate), load [`skills/design/product-design-studio/SKILL.md`](skills/design/product-design-studio/SKILL.md).
-  - Otherwise load [`skills/design/SKILL.md`](skills/design/SKILL.md) (or [`skills/ui-design-skills/SKILL.md`](skills/ui-design-skills/SKILL.md)) and suggest only the 1–3 matching skills from [`skills/design/linked-skills/README.md`](skills/design/linked-skills/README.md) on demand. If an optional skill is not installed, offer its `npx --yes skills add ...` command (or `preferred-skills install ui-design-skills`).
+- **Suggestions**: (also the target of `/derek-agent-skills:design` and `/derek-skills:design`)
+  - For designing a **proposed product from features & functionalities** (3–5 single-page vibe choices, A2UI, multi-theme, designer debate), load [`skills/design/product-design-studio/SKILL.md`](skills/design/product-design-studio/SKILL.md).
+  - Otherwise load [`skills/design/SKILL.md`](skills/design/SKILL.md) (or [`skills/ui-design-skills/SKILL.md`](skills/ui-design-skills/SKILL.md)) and suggest only the 1–3 matching skills from [`skills/design/linked-skills/README.md`](skills/design/linked-skills/README.md) on demand. After the first design ask whether to dial motion up or down; when settled, ask whether to make a Cinetic product brief. If an optional skill is missing, offer its `npx --yes skills add ...` command (or `preferred-skills install ui-design-skills`).
 
 ---
 

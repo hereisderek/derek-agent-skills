@@ -49,10 +49,10 @@ description: >-
 - [Interaction-driven animation](#interaction-driven-animation) (`/derek-skills:interaction-driven-animation`) — Make animations that a user triggers by touching, dragging, scrolling or swiping follow the input exactly, and only continue on...
 ### Part 3B: Design, A2UI & Product Design Studio
 
-- [Design Router (`/derek-skills:design`)](#design) (`/derek-skills:design`) — Dedicated design router for Derek's agent skills. Routes product UI/UX creation from features and functionalities to product-de...
+- [Design Router (`/derek-agent-skills:design`, `/derek-skills:design`)](#design) (`/derek-skills:design`) — Triggered by `/derek-agent-skills:design`, `/derek-skills:design`, "design router", or "design studio". Dedicated design router...
 - [Product Design Studio (`/derek-skills:product-design-studio`)](#product-design-studio) (`/derek-skills:product-design-studio`) — End-to-end product UI/UX design workflow and multi-agent design bot. Turns a proposed product's features and functionalities in...
 - [Linked Design, Motion & Product-Brief Skills](#design-linked-skills) — Directory of linked UI, anti-slop, A2UI, brand-system, motion, Cinetic, and suggested companion skills for on-demand loading or...
-- [UI design skills (`/derek-skills:ui-design-skills`)](#ui-design-skills) (`/derek-skills:ui-design-skills`) — Curated UI, visual design and motion skills and when to use each. Use for any task that designs, redesigns, polishes or reviews...
+- [UI design skills (`/derek-agent-skills:design`, `/derek-skills:design`, `/derek-skills:ui-design-skills`)](#ui-design-skills) (`/derek-skills:ui-design-skills`) — Triggered by `/derek-agent-skills:design`, `/derek-skills:design`, `/derek-skills:ui-design-skills`, "design skills" or "ui ski...
 ### Part 4: Philipp Lackner (PL) Architecture Bundle
 
 - [Philipp Lackner Coding Skills Bundle (`PL Coding Skills Bundle`)](#pl-coding-skills-bundle) (`/derek-skills:pl-coding-skills-bundle`) — Philipp Lackner's (PL) opinionated Android and Kotlin Multiplatform (KMP) architecture and coding skills bundle. Covers foundat...
@@ -124,7 +124,7 @@ When invoked via **"load derek agent skill"**, **"load derek agent skills"**, **
 | **Mobile & KMP** | `/derek-skills:adaptive-ui-checklist` | Window size classes, foldables, hinges, and dual-pane ergonomics | [`skills/adaptive-ui-checklist/SKILL.md`](skills/adaptive-ui-checklist/SKILL.md) |
 | **Mobile & KMP** | `/derek-skills:android-design-gallery-and-signing` | Material 3 component catalog and release keystore signing safety | [`skills/android-design-gallery-and-signing/SKILL.md`](skills/android-design-gallery-and-signing/SKILL.md) |
 | **Animation** | `/derek-skills:interaction-driven-animation` | 1:1 gesture tracking, physics springs, and momentum flings | [`skills/interaction-driven-animation/SKILL.md`](skills/interaction-driven-animation/SKILL.md) |
-| **Design & UI** | `/derek-skills:design` | Dedicated design router: on-demand UI/motion/brief skill loader, `npx` install advisor, and domain color rules | [`skills/design/SKILL.md`](skills/design/SKILL.md) |
+| **Design & UI** | `/derek-agent-skills:design` (alias `/derek-skills:design`) | Dedicated design router: on-demand UI/motion/brief skill loader, `npx` install advisor, and domain color rules | [`skills/design/SKILL.md`](skills/design/SKILL.md) |
 | **Design & UI** | `/derek-skills:product-design-studio` | Design a proposed product from features: 3–5 single-page A2UI vibe showcases, multi-theme mixing, 2+ designer debate, motion dial & Cinetic brief | [`skills/design/product-design-studio/SKILL.md`](skills/design/product-design-studio/SKILL.md) |
 | **Design & UI** | `/derek-skills:ui-design-skills` | Quick task-to-skill lookup table for UI, anti-slop, animation, and Cinetic skills | [`skills/ui-design-skills/SKILL.md`](skills/ui-design-skills/SKILL.md) |
 | **Architecture** | `/derek-skills:pl-coding-skills-bundle` | Philipp Lackner 21-skill architecture bundle (Compose, MVI, Koin, navigation, error handling, testing) | [`skills/PL Coding Skills Bundle/SKILL.md`](skills/PL%20Coding%20Skills%20Bundle/SKILL.md) |
@@ -150,9 +150,9 @@ When loaded in a project directory, inspect the workspace and proactively sugges
 
 ### C. UI, Design and Animation Work
 - **Detection**: a UI framework in `package.json` (react, next, vue, svelte, astro, tailwind), `index.html`, Compose/SwiftUI UI, or a request about designing a proposed product, redesigning UI, landing pages, A2UI surfaces, animation, or generic-looking UI.
-- **Suggestions**:
-  - For designing a **proposed product from features & functionalities** (multiple vibe choices, A2UI, multi-theme, designer debate), load [`skills/design/product-design-studio/SKILL.md`](skills/design/product-design-studio/SKILL.md).
-  - Otherwise load [`skills/design/SKILL.md`](skills/design/SKILL.md) (or [`skills/ui-design-skills/SKILL.md`](skills/ui-design-skills/SKILL.md)) and suggest only the 1–3 matching skills from [`skills/design/linked-skills/README.md`](skills/design/linked-skills/README.md) on demand. If an optional skill is not installed, offer its `npx --yes skills add ...` command (or `preferred-skills install ui-design-skills`).
+- **Suggestions**: (also the target of `/derek-agent-skills:design` and `/derek-skills:design`)
+  - For designing a **proposed product from features & functionalities** (3–5 single-page vibe choices, A2UI, multi-theme, designer debate), load [`skills/design/product-design-studio/SKILL.md`](skills/design/product-design-studio/SKILL.md).
+  - Otherwise load [`skills/design/SKILL.md`](skills/design/SKILL.md) (or [`skills/ui-design-skills/SKILL.md`](skills/ui-design-skills/SKILL.md)) and suggest only the 1–3 matching skills from [`skills/design/linked-skills/README.md`](skills/design/linked-skills/README.md) on demand. After the first design ask whether to dial motion up or down; when settled, ask whether to make a Cinetic product brief. If an optional skill is missing, offer its `npx --yes skills add ...` command (or `preferred-skills install ui-design-skills`).
 
 ---
 
@@ -1336,9 +1336,9 @@ An explicit instruction from the user for a particular animation takes precedenc
 > **Sub-Skill Identity:** `design`  
 > **Command:** `/derek-skills:design`  
 > **Source File:** [`skills/design/SKILL.md`](skills/design/SKILL.md)  
-> **Description:** Dedicated design router for Derek's agent skills. Routes product UI/UX creation from features and functionalities to product-design-studio (3-5 single-page A2UI vibe showcases, product-aligned color psychology, mix-and-match multi-theming, 2+ designer debate, motion dial, and Cinetic product briefs), and manages on-demand loading or npx installation suggestions for external UI, anti-slop, brand, motion, and launch-film skills.  
+> **Description:** Triggered by `/derek-agent-skills:design`, `/derek-skills:design`, "design router", or "design studio". Dedicated design router for Derek's agent skills. Routes product UI/UX creation from features and functionalities to product-design-studio (3-5 single-page A2UI vibe showcases, product-aligned color psychology, mix-and-match multi-theming, 2+ designer debate, motion dial, and Cinetic product briefs), and manages on-demand loading or npx installation suggestions for external UI, anti-slop, brand, motion, and launch-film skills.  
 
-# Design Router (`/derek-skills:design`)
+# Design Router (`/derek-agent-skills:design`, `/derek-skills:design`)
 
 Central entry point for UI/UX design, product prototyping with **A2UI**, anti-slop visual polish, motion calibration, multi-designer critique, and product-brief films.
 
@@ -1608,9 +1608,11 @@ On-demand skill directory for [`skills/design/SKILL.md`](../SKILL.md) and [`skil
 > **Sub-Skill Identity:** `ui-design-skills`  
 > **Command:** `/derek-skills:ui-design-skills`  
 > **Source File:** [`skills/ui-design-skills/SKILL.md`](skills/ui-design-skills/SKILL.md)  
-> **Description:** Curated UI, visual design and motion skills and when to use each. Use for any task that designs, redesigns, polishes or reviews a user interface (web, mobile, landing page, dashboard), adds animation or transitions, or fixes "AI-looking" generic UI; also when the user asks which design skill to use. Routes to unslop, impeccable, taste-skill, AntiSlopUI, emilkowalski/skills, web-design-guidelines, make-interfaces-feel-better, motion-design and awesome-design-md, and says when to offer the motion dial and a Cinetic product-brief film.  
+> **Description:** Triggered by `/derek-agent-skills:design`, `/derek-skills:design`, `/derek-skills:ui-design-skills`, "design skills" or "ui skills". Curated UI, visual design and motion skills and when to use each. Use for any task that designs, redesigns, polishes or reviews a user interface (web, mobile, landing page, dashboard), adds animation or transitions, or fixes "AI-looking" generic UI; also when the user asks which design skill to use. Routes to unslop, impeccable, taste-skill, AntiSlopUI, emilkowalski/skills, web-design-guidelines, make-interfaces-feel-better, motion-design and awesome-design-md, and says when to offer the motion dial and a Cinetic product-brief film.  
 
-# UI design skills (`/derek-skills:ui-design-skills`)
+# UI design skills (`/derek-agent-skills:design`, `/derek-skills:design`, `/derek-skills:ui-design-skills`)
+
+Trigger words: `/derek-agent-skills:design` (also `/derek-skills:design`), `/derek-skills:ui-design-skills`, "design skills", "ui skills". When invoked by one of these, start at section 1 and ask what is being designed.
 
 Load **only the skill(s) that match the task**; do not read all of them. If a skill below is not installed, offer its install line (section 5) instead of improvising its rules from memory. These are suggestions: pick other good skills when the task calls for it and say why.
 

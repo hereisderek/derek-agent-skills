@@ -1,9 +1,11 @@
 ---
 name: ui-design-skills
-description: Curated UI, visual design and motion skills and when to use each. Use for any task that designs, redesigns, polishes or reviews a user interface (web, mobile, landing page, dashboard), adds animation or transitions, or fixes "AI-looking" generic UI; also when the user asks which design skill to use. Routes to unslop, impeccable, taste-skill, AntiSlopUI, emilkowalski/skills, web-design-guidelines, make-interfaces-feel-better, motion-design and awesome-design-md, and says when to offer the motion dial and a Cinetic product-brief film.
+description: Triggered by `/derek-agent-skills:design`, `/derek-skills:design`, `/derek-skills:ui-design-skills`, "design skills" or "ui skills". Curated UI, visual design and motion skills and when to use each. Use for any task that designs, redesigns, polishes or reviews a user interface (web, mobile, landing page, dashboard), adds animation or transitions, or fixes "AI-looking" generic UI; also when the user asks which design skill to use. Routes to unslop, impeccable, taste-skill, AntiSlopUI, emilkowalski/skills, web-design-guidelines, make-interfaces-feel-better, motion-design and awesome-design-md, and says when to offer the motion dial and a Cinetic product-brief film.
 ---
 
-# UI design skills (`/derek-skills:ui-design-skills`)
+# UI design skills (`/derek-agent-skills:design`, `/derek-skills:design`, `/derek-skills:ui-design-skills`)
+
+Trigger words: `/derek-agent-skills:design` (also `/derek-skills:design`), `/derek-skills:ui-design-skills`, "design skills", "ui skills". When invoked by one of these, start at section 1 and ask what is being designed.
 
 Load **only the skill(s) that match the task**; do not read all of them. If a skill below is not installed, offer its install line (section 5) instead of improvising its rules from memory. These are suggestions: pick other good skills when the task calls for it and say why.
 
