@@ -2,17 +2,18 @@
 name: derek-agent-skills
 description: >-
   Consolidated single-file edition of Derek's complete agent skills suite (derek-agent-skills).
-  Merges all 32 modular engineering, workflow, infrastructure, testing, and architecture skills
+  Merges all 38 modular engineering, workflow, design, infrastructure, testing, and architecture skills
   into one self-contained reference, including Worktrunk worktrees, release CI/CD, markdown conversion,
   preferred skills, multi-agent orchestration, StageDroid remote device management, Android/KMP suite,
-  adaptive UI checklist, Android design gallery & signing, interaction-driven animation, Docker hosts,
+  adaptive UI checklist, Android design gallery & signing, interaction-driven animation,
+  Design Router & Product Design Studio (A2UI), Docker hosts,
   and the complete 20-skill Philipp Lackner Android & KMP Architecture Bundle.
 ---
 
 # Derek's Agent Skills — Consolidated Edition (`SKILL.merged.md`)
 
 > **Single-File Consolidated Edition**  
-> Merges all 32 engineering skills, infrastructure guides, and architecture references within the `derek-agent-skills` repository into one comprehensive document.  
+> Merges all 38 engineering skills, design workflows, infrastructure guides, and architecture references within the `derek-agent-skills` repository into one comprehensive document.  
 > Every sub-skill is included **100% unabridged** with all rules, code templates, scripts, tables, and workflows fully preserved.
 
 > **Online Access & Always-Updated Upstream:**  
@@ -46,6 +47,11 @@ description: >-
 - [Adaptive UI checklist](#adaptive-ui-checklist) (`/derek-skills:adaptive-ui-checklist`) — Checklist for writing or changing any UI (Jetpack Compose or Compose Multiplatform, SwiftUI or UIKit, web) so it works on every...
 - [Android Design System, Component Gallery, Dummy Data & Signing](#android-design-gallery-and-signing) (`/derek-skills:android-design-gallery-and-signing`) — Enforce Android design language and window insets (status bar, display cutout, bottom navigation bar, multi-density/resolution ...
 - [Interaction-driven animation](#interaction-driven-animation) (`/derek-skills:interaction-driven-animation`) — Make animations that a user triggers by touching, dragging, scrolling or swiping follow the input exactly, and only continue on...
+### Part 3B: Design, A2UI & Product Design Studio
+
+- [Design Router (`/derek-skills:design`)](#design) (`/derek-skills:design`) — Dedicated design router for Derek's agent skills. Routes product UI/UX creation from features and functionalities to product-de...
+- [Product Design Studio (`/derek-skills:product-design-studio`)](#product-design-studio) (`/derek-skills:product-design-studio`) — End-to-end product UI/UX design workflow and multi-agent design bot. Turns a proposed product's features and functionalities in...
+- [Linked Design, Motion & Product-Brief Skills](#design-linked-skills) — Directory of linked UI, anti-slop, A2UI, brand-system, motion, Cinetic, and suggested companion skills for on-demand loading or...
 - [UI design skills (`/derek-skills:ui-design-skills`)](#ui-design-skills) (`/derek-skills:ui-design-skills`) — Curated UI, visual design and motion skills and when to use each. Use for any task that designs, redesigns, polishes or reviews...
 ### Part 4: Philipp Lackner (PL) Architecture Bundle
 
@@ -118,7 +124,9 @@ When invoked via **"load derek agent skill"**, **"load derek agent skills"**, **
 | **Mobile & KMP** | `/derek-skills:adaptive-ui-checklist` | Window size classes, foldables, hinges, and dual-pane ergonomics | [`skills/adaptive-ui-checklist/SKILL.md`](skills/adaptive-ui-checklist/SKILL.md) |
 | **Mobile & KMP** | `/derek-skills:android-design-gallery-and-signing` | Material 3 component catalog and release keystore signing safety | [`skills/android-design-gallery-and-signing/SKILL.md`](skills/android-design-gallery-and-signing/SKILL.md) |
 | **Animation** | `/derek-skills:interaction-driven-animation` | 1:1 gesture tracking, physics springs, and momentum flings | [`skills/interaction-driven-animation/SKILL.md`](skills/interaction-driven-animation/SKILL.md) |
-| **Design & UI** | `/derek-skills:ui-design-skills` | Which UI/design/motion skill to use (unslop, impeccable, taste, Emil Kowalski, web-design-guidelines, motion-design); asks to dial motion up/down and offers a Cinetic product brief | [`skills/ui-design-skills/SKILL.md`](skills/ui-design-skills/SKILL.md) |
+| **Design & UI** | `/derek-skills:design` | Dedicated design router: on-demand UI/motion/brief skill loader, `npx` install advisor, and domain color rules | [`skills/design/SKILL.md`](skills/design/SKILL.md) |
+| **Design & UI** | `/derek-skills:product-design-studio` | Design a proposed product from features: 3–5 single-page A2UI vibe showcases, multi-theme mixing, 2+ designer debate, motion dial & Cinetic brief | [`skills/design/product-design-studio/SKILL.md`](skills/design/product-design-studio/SKILL.md) |
+| **Design & UI** | `/derek-skills:ui-design-skills` | Quick task-to-skill lookup table for UI, anti-slop, animation, and Cinetic skills | [`skills/ui-design-skills/SKILL.md`](skills/ui-design-skills/SKILL.md) |
 | **Architecture** | `/derek-skills:pl-coding-skills-bundle` | Philipp Lackner 21-skill architecture bundle (Compose, MVI, Koin, navigation, error handling, testing) | [`skills/PL Coding Skills Bundle/SKILL.md`](skills/PL%20Coding%20Skills%20Bundle/SKILL.md) |
 | **Infrastructure** | `/derek-skills:docker-hosts` | Execute Docker/Podman workloads on container LXCs (`docker-lxc` 2028, `podman-lxc` 2029), portbridge, and Caddy reverse proxy | [`skills/docker-hosts/SKILL.md`](skills/docker-hosts/SKILL.md) |
 
@@ -141,8 +149,10 @@ When loaded in a project directory, inspect the workspace and proactively sugges
   - If **OpenSpec (`openspec`)** is missing, offer: `npm install -g @fission-ai/openspec@latest`.
 
 ### C. UI, Design and Animation Work
-- **Detection**: a UI framework in `package.json` (react, next, vue, svelte, astro, tailwind), `index.html`, Compose/SwiftUI UI, or a request about design, redesign, landing pages, animation or generic-looking UI.
-- **Suggestions**: load `skills/ui-design-skills/SKILL.md` and suggest the one or two matching skills (e.g. `unslop` to fix AI-looking UI, `impeccable` or `design-taste-frontend` for direction, `web-design-guidelines` to review, `emilkowalski/skills` and `motion-design` for animation). After the first design ask whether to dial motion up or down; when it works, ask whether to make a Cinetic product brief. If a suggested skill is missing, offer `preferred-skills install ui-design-skills`.
+- **Detection**: a UI framework in `package.json` (react, next, vue, svelte, astro, tailwind), `index.html`, Compose/SwiftUI UI, or a request about designing a proposed product, redesigning UI, landing pages, A2UI surfaces, animation, or generic-looking UI.
+- **Suggestions**:
+  - For designing a **proposed product from features & functionalities** (multiple vibe choices, A2UI, multi-theme, designer debate), load [`skills/design/product-design-studio/SKILL.md`](skills/design/product-design-studio/SKILL.md).
+  - Otherwise load [`skills/design/SKILL.md`](skills/design/SKILL.md) (or [`skills/ui-design-skills/SKILL.md`](skills/ui-design-skills/SKILL.md)) and suggest only the 1–3 matching skills from [`skills/design/linked-skills/README.md`](skills/design/linked-skills/README.md) on demand. If an optional skill is not installed, offer its `npx --yes skills add ...` command (or `preferred-skills install ui-design-skills`).
 
 ---
 
@@ -407,7 +417,8 @@ This skill manages Derek's preferred agent skills, tracking their repositories, 
 | **Android CLI (Google)** | [android/skills](https://github.com/android/skills) | `npx --yes skills add android/skills -g --skill android-cli -y` | Official Android CLI skill for device layout inspection, screenshots, UI testing, and emulator control |
 | **android/skills (The Full Suite)** | [android/skills](https://github.com/android/skills) | `npx --yes skills add android/skills -g --full-depth -y` | Google's complete official suite of 21+ Android & KMP skills (adaptive, camerax, compose, navigation-3, testing-setup, r8-analyzer, edge-to-edge, wear-compose, etc.) |
 | **A2UI (a2ui-project)** | [a2ui-project/a2ui](https://github.com/a2ui-project/a2ui) | `npx --yes skills add a2ui-project/a2ui -g --full-depth -s a2ui a2ui-migration -y` | Agent-generated UI protocol (generative UI on Flutter/Angular/Lit/native) and SDK/protocol migration guides |
-| **UI, design & motion set** | see [`ui-design-skills`](../ui-design-skills/SKILL.md) | `manage_skills.sh install ui-design-skills` | unslop, impeccable, antislop-design, Emil Kowalski animation skills, web-design-guidelines, make-interfaces-feel-better, motion-design, motionmaxxing, cinetic |
+| **UI, design & motion set** | see [`design`](../design/SKILL.md) / [`ui-design-skills`](../ui-design-skills/SKILL.md) | `manage_skills.sh install ui-design-skills` | unslop, impeccable, antislop-design, Emil Kowalski animation skills, web-design-guidelines, make-interfaces-feel-better, motion-design, motionmaxxing, cinetic |
+| **UI & Copy Suggested Extras** | see [`design/linked-skills`](../design/linked-skills/README.md) | `manage_skills.sh install ui-design-suggested-extras` | Optional companions: Vercel `writing-guidelines`, `composition-patterns`, `vercel-react-view-transitions`, and Emil `mobile-native`, `apple-design`, `animate-expo` |
 
 ## Usage Commands
 
@@ -1318,6 +1329,280 @@ An explicit instruction from the user for a particular animation takes precedenc
 
 ---
 
+# Part 3B: Design, A2UI & Product Design Studio
+
+<a id="design"></a>
+
+> **Sub-Skill Identity:** `design`  
+> **Command:** `/derek-skills:design`  
+> **Source File:** [`skills/design/SKILL.md`](skills/design/SKILL.md)  
+> **Description:** Dedicated design router for Derek's agent skills. Routes product UI/UX creation from features and functionalities to product-design-studio (3-5 single-page A2UI vibe showcases, product-aligned color psychology, mix-and-match multi-theming, 2+ designer debate, motion dial, and Cinetic product briefs), and manages on-demand loading or npx installation suggestions for external UI, anti-slop, brand, motion, and launch-film skills.  
+
+# Design Router (`/derek-skills:design`)
+
+Central entry point for UI/UX design, product prototyping with **A2UI**, anti-slop visual polish, motion calibration, multi-designer critique, and product-brief films.
+
+---
+
+## 1. On-Demand Loading & `npx` Suggestion Protocol
+
+Keep context lean. Never load all linked design skills into context at once.
+
+1. **Classify the request** using the routing table in Section 2.
+2. **Select at most 1 to 3 relevant skills** from [`linked-skills/README.md`](linked-skills/README.md).
+3. **Check local availability** in `~/.agents/skills/<skill-name>/SKILL.md` (or run [`scripts/check-or-install-design-skills.sh --check`](scripts/check-or-install-design-skills.sh)):
+   - **If installed**: load only the selected skill file(s) on demand when needed for the current step, or tell the user which skill(s) you recommend loading.
+   - **If not installed (optional skill)**: suggest the skill to the user with a one-line explanation of why it fits and provide the exact `npx` install command from [`linked-skills/README.md`](linked-skills/README.md) before proceeding (or ask if you should run it).
+
+---
+
+## 2. Task Router
+
+| Goal / Request | Primary Skill / Workflow | Companion Linked Skills (Load On Demand) |
+|---|---|---|
+| **Design a proposed product from features & functionalities** (3–5 single-page vibe choices, A2UI, touch-friendly, theme/font mixing, designer debate, motion dial, optional product brief) | [`product-design-studio/SKILL.md`](product-design-studio/SKILL.md) | `a2ui`, `design-taste-frontend` or `impeccable`, `unslop` / `antislop-design`, `make-interfaces-feel-better` |
+| **Quick skill picker or lightweight UI pass** | [`../ui-design-skills/SKILL.md`](../ui-design-skills/SKILL.md) | Matching entry in [`linked-skills/README.md`](linked-skills/README.md) |
+| **Fix existing UI that looks AI-generated ("vibecoded")** | [`linked-skills/unslop.md`](linked-skills/unslop.md) | `antislop-ui`, `impeccable` (`critique`, `polish`), `make-interfaces-feel-better` |
+| **Build agent-generated / streaming native UI at runtime** | [`linked-skills/a2ui.md`](linked-skills/a2ui.md) | `make-interfaces-feel-better`, `adaptive-ui-checklist` |
+| **Match an established brand's design language (`DESIGN.md`)** | [`linked-skills/awesome-design-md.md`](linked-skills/awesome-design-md.md) | [`scripts/fetch-brand-design-md.sh`](scripts/fetch-brand-design-md.sh), `impeccable` |
+| **Audit accessibility, hit targets, forms, focus, and UI microcopy** | [`linked-skills/vercel-web-and-suggested-skills.md`](linked-skills/vercel-web-and-suggested-skills.md) | `web-design-guidelines`, `writing-guidelines`, `adaptive-ui-checklist` |
+| **Add, dial up, or dial down UI animations & transitions** | [`linked-skills/emil-kowalski-skills.md`](linked-skills/emil-kowalski-skills.md) | `lottie-motion-design`, `vercel-react-view-transitions`, `interaction-driven-animation` |
+| **Create a product brief video or launch showcase film** | [`linked-skills/cinetic.md`](linked-skills/cinetic.md) | `motionmaxxing`, [`product-design-studio/references/product-brief-cinetic.md`](product-design-studio/references/product-brief-cinetic.md) |
+
+---
+
+## 3. Core Non-Negotiables Across All Design Work
+
+1. **Product-Aligned Color & Emotional Register**:
+   - Colors must reflect what the product actually does and how the user should feel using it:
+     - **Calm / Planning / Notes / Focus / Wellness**: low-arousal tinted neutrals (warm stone, paper, linen, soft slate) paired with calm sage, muted mineral blue, or forest accents.
+     - **Urgent / Alert / Incident Ops / Countdown / Dispatch**: quiet high-contrast neutral chrome (deep charcoal or crisp chalk) paired with unmistakable signal red, vermilion, or amber reserved for urgent states, SLA timers, and critical actions.
+     - **Precision / Finance / Engineering / Data**: high-legibility neutral surfaces, `tabular-nums`, structural hairline dividers, and strict semantic status colors.
+     - **Warm Consumer / Culinary / Hospitality / Craft**: tactile earth, terracotta, espresso, olive, or warm cream tones grounded in real photography/materials.
+2. **No AI-Generated Tells**:
+   - Never default to purple-to-cyan gradients, glowing cards, `Inter` everywhere without typographic hierarchy, 3-column generic icon cards, emoji badges (`✨`), or AI filler words (`Seamless`, `Elevate`, `Unleash`, `Next-Gen`).
+3. **Delightful & Touch-Friendly by Default**:
+   - Minimum `44x44px` (`48x48dp` on Android) hit targets, thumb-friendly primary actions, immediate tactile press states, 1:1 finger-tracked gestures (`interaction-driven-animation`), and zero hover-only traps.
+4. **Post-Design Checkpoints**:
+   - Once an initial design is ready, ask whether to **dial motion up or lower it**.
+   - Once the UI and motion are settled, ask whether to create a **Product Brief Showcase** (interactive brief or `cinetic` launch film), unless running in unattended Automatic Mode.
+
+---
+
+## 4. Directory Contents
+
+- [`product-design-studio/SKILL.md`](product-design-studio/SKILL.md) — End-to-end Product Design Studio workflow and multi-agent debate bot.
+- [`linked-skills/README.md`](linked-skills/README.md) — Directory of all linked UI, A2UI, brand, motion, and brief skills (plus suggested companions) with on-demand triggers and `npx` install commands.
+- [`scripts/check-or-install-design-skills.sh`](scripts/check-or-install-design-skills.sh) — Inspects installed status in `~/.agents/skills` and installs selected optional skills via `npx`.
+- [`scripts/fetch-brand-design-md.sh`](scripts/fetch-brand-design-md.sh) — Lists and downloads individual brand `DESIGN.md` specs from `VoltAgent/awesome-design-md` on demand.
+
+---
+
+<a id="product-design-studio"></a>
+
+> **Sub-Skill Identity:** `product-design-studio`  
+> **Command:** `/derek-skills:product-design-studio`  
+> **Source File:** [`skills/design/product-design-studio/SKILL.md`](skills/design/product-design-studio/SKILL.md)  
+> **Description:** End-to-end product UI/UX design workflow and multi-agent design bot. Turns a proposed product's features and functionalities into 3 to 5 (or user-specified) modern, non-AI-looking, touch-friendly single-page A2UI vibe showcases with product-aligned color schemes, supports mix-and-match multi-theming (themes, palettes, fonts, styles), runs optional 2+ designer agent debates, calibrates animations up or down, and optionally builds a Cinetic product brief showcase.  
+
+# Product Design Studio (`/derek-skills:product-design-studio`)
+
+Turn a proposed product's features and functionalities into a refined, touch-friendly, **A2UI-ready** interface that looks human-crafted rather than AI-generated.
+
+---
+
+## 0. Operating Mode & On-Demand Skill Loading
+
+### Operating Modes
+- **Interactive Mode (Default)**: Pause at each decision gate so the user chooses the vibe direction/combinations, resolves multi-designer trade-offs, sets the motion dial, and decides on a product brief showcase.
+- **Automatic Mode** (triggered when the user says `auto`, `automatic mode`, or requests an unattended run): Do not block on intermediate prompts. Run the multi-designer debate internally, resolve trade-offs via a Lead Design Director against the product brief, keep tactile Level 3 motion unless the domain requires quieter/bolder motion, and deliver a complete summary of every decision made.
+
+### On-Demand Skill Selection (Never Load Everything at Once)
+Before starting each stage, check [`../linked-skills/README.md`](../linked-skills/README.md) and [`../scripts/check-or-install-design-skills.sh --check`](../scripts/check-or-install-design-skills.sh):
+1. Pick **only the 1–3 linked skills** needed for the current stage.
+2. If installed in `~/.agents/skills/<name>/SKILL.md`, read them on demand (or ask the user if they want a specific optional lens loaded).
+3. If missing, suggest the skill to the user along with its exact `npx --yes skills add ...` install command rather than guessing its contents from memory.
+   - Required protocol baseline: **A2UI** (`npx --yes skills add a2ui-project/a2ui -g --full-depth -s a2ui a2ui-migration -y`).
+
+---
+
+## Stage 1 — Product Intake & Domain Color Grounding
+
+1. **Confirm Product Scope**:
+   - Extract or ask concisely for:
+     1. Core **features and functionalities** of the proposed product.
+     2. Primary **target devices / form factors** (mobile touch, tablet/kiosk, responsive web, cross-platform A2UI).
+     3. Any explicit constraints (prototype count if different from 3–5, required brand references, multi-theme requirements, or Automatic Mode).
+2. **Ground the Color Scheme in the Product's Domain** (see [`references/domain-color-and-anti-slop.md`](references/domain-color-and-anti-slop.md)):
+   - Never pick arbitrary gradients or generic SaaS blue/purple. Derive each prototype's palette from the product's functional and emotional register:
+     - **Calm / Planner / Notes / Habit / Reading / Wellness**: soft low-arousal surfaces (warm paper, oat, mist, soft slate) with calm sage, eucalyptus, muted mineral blue, or warm sand accents.
+     - **Urgency / Incident Triage / Alerts / Countdown / Live Dispatch**: disciplined neutral ground (deep graphite or crisp chalk) so **signal red, vermilion, or high-visibility amber** commands immediate attention strictly on urgent states, timers, and primary escalations.
+     - **Precision / Finance / DevTools / Analytics**: high-contrast neutral chrome, `tabular-nums`, hairline structural dividers, and semantic status tokens.
+     - **Tactile Consumer / Culinary / Travel / Craft**: warm material tones (terracotta, linen, espresso, olive) paired with real domain imagery and expressive editorial typography.
+
+---
+
+## Stage 2 — Generate 3 to 5 Single-Page Vibe Showcases (A2UI + Touch-First)
+
+Load on demand: `a2ui`, plus 1–2 direction/craft skills (`design-taste-frontend` or `impeccable`, `unslop` / `antislop-design`, `make-interfaces-feel-better`). Optionally fetch a reference `DESIGN.md` via `../scripts/fetch-brand-design-md.sh` if the user names an inspiration brand.
+
+1. **Prototype Count**:
+   - Build **3 to 5 distinct single-page showcases** by default, or the **exact number specified by the user**.
+2. **What Each Single-Page Showcase Must Demonstrate** (see [`references/a2ui-vibe-showcases.md`](references/a2ui-vibe-showcases.md)):
+   - **Real Product Functionality**: Render an interactive single-page slice of the user's actual proposed features (e.g., an interactive schedule block & quick-capture bar for a planner; a live triage queue & escalation action sheet for an urgent ops app). Never use `Lorem Ipsum` or generic marketing stat walls.
+   - **Genuinely Distinct Direction per Page**: Vary theme polarity (warm daylight, crisp light, deep dark, high-contrast tactile), domain-appropriate color schema, font pairing (editorial serif + grotesque, geometric humanist, precision mono + neo-grotesque), surface treatment, and layout rhythm across all 3–5 choices.
+   - **Touch-Friendly & Delightful**:
+     - Minimum `44x44px` (`48x48dp`) touch targets with generous spacing.
+     - Primary actions placed in natural thumb/reach zones.
+     - Immediate press feedback (`scale(0.97)` / tactile spring) and gesture-friendly sheets/toggles/segmented controls with zero hover-only traps.
+     - Concentric border radii (`outer_radius = inner_radius + padding`) and optical icon alignment.
+   - **A2UI Architecture Native**:
+     - Express layout surfaces and interactive widgets cleanly against **A2UI v1.0 / v0.9** component catalog concepts (`Surface`, `Card`, `Button`, `TextField`, `ChoiceGroup`, `Slider`, `Modal`/`Sheet`, plus custom domain catalog components) backed by clean CSS custom properties / JSON tokens (`--bg-canvas`, `--bg-surface`, `--text-primary`, `--accent-primary`, `--font-display`, `--font-sans`, `--radius-card`, etc.).
+   - **Comparison Harness**:
+     - Provide each vibe as a clean single page (or mount all 3–5 inside [`templates/vibe-lab-harness.html`](templates/vibe-lab-harness.html) with a collapsible switcher pill so every detail—color, theme, font, radius, density—can be inspected full-bleed and adjusted live).
+
+---
+
+## Stage 3 — User Direction, Mix-and-Match & Multi-Theme Synthesis
+
+*(In Interactive Mode, present the 3–5 showcases and ask the user how to proceed. In Automatic Mode, synthesize the strongest direction + light/dark semantic tokens automatically.)*
+
+Support any of the following user choices:
+1. **Single Winner**: Advance one prototype and refine specific details (hue, contrast, font size, spacing, control style).
+2. **Cross-Prototype Mix-and-Match**: Combine specific layers across choices (for example: *"Prototype 1 layout + Prototype 3 font pairing + Prototype 2 calm sage palette + Prototype 4 tactile button style"*).
+3. **Multi-Theme / Multi-Schema Architecture**: Support multiple switchable **themes, color schemas, font presets, or style densities** in the final product (e.g., *Calm Focus* + *Urgent Sprint* + *OLED Night*, or user-customizable font/surface presets) via a unified semantic token layer that drives all A2UI catalog components without duplicating layout logic.
+
+---
+
+## Stage 4 — Multi-Designer Agent Debate (2+ Designers)
+
+*(In Interactive Mode, ask: **"Would you like me to run a critique and debate between two (or three) designer agents to sharpen the design before finalizing?"** In Automatic Mode, run this step automatically.)*
+
+Follow [`references/designer-debate-protocol.md`](references/designer-debate-protocol.md):
+1. Spawn **2 (or 3) Designer Subagents** with distinct critical lenses:
+   - **Designer 1 — Quiet Craft & Touch Functionalist** (`unslop`, `make-interfaces-feel-better`, `emil-design-eng`, `gestures`): strips visual noise, enforces *"one bright element, quiet chrome"*, checks optical alignment, concentric radii, and thumb-zone speed.
+   - **Designer 2 — Domain Character & Signature Delight Director** (`design-taste-frontend`, `impeccable`, `awesome-design-md`): pushes unmistakable product personality, domain-authentic color emotion (calm vs urgent), expressive typography, and memorable tactile moments.
+   - **Designer 3 *(Optional — include when A2UI complexity or multi-theming is high)*** — **A2UI Systems & Accessibility Critic** (`a2ui`, `web-design-guidelines`, `adaptive-ui-checklist`, `writing-guidelines`): audits A2UI catalog boundaries, multi-theme contrast (`WCAG AA/AAA`), hit targets, and human microcopy.
+2. Run a structured critique + rebuttal round:
+   - **Consensus improvements** (where designers agree) are ready to apply immediately.
+   - **Genuine trade-offs** (e.g., denser power-user single-screen view vs calmer progressive-disclosure sheet):
+     - **Interactive Mode**: present the 1–3 trade-offs concisely and let the user decide.
+     - **Automatic Mode**: a **Lead Design Director** resolves each trade-off against the product's core goal and applies the winning changes.
+
+---
+
+## Stage 5 — Build Core A2UI Design & Calibrate Motion ("Dial Up or Lower It")
+
+1. **Assemble the Refined Product Design**:
+   - Build the full feature views, multi-theme token sheet (`DESIGN.md` + `tokens.css` / `tokens.json`), and A2UI catalog/surface definitions with a **balanced Level 3 tactile motion baseline** (150–250ms `cubic-bezier(0.16, 1, 0.3, 1)` transitions, 1:1 finger-tracked gestures via `interaction-driven-animation`, `transform`/`opacity`-only compositing, `prefers-reduced-motion` support).
+2. **Always Ask the Motion Calibration Question** *(Interactive Mode)*:
+   > *"Animations and element transitions are currently at a balanced tactile baseline. Would you like to **dial motion up** (richer shared-element transitions, choreographed staggers, expressive state morphs), **dial it down** (faster, subtler, minimal transitions), or keep it as is?"*
+3. **Apply Selected Motion Level** (see [`references/motion-dial-calibration.md`](references/motion-dial-calibration.md)):
+   - **Dial Up (Levels 4–5)**: Load on demand (or suggest via `npx`) `animate`, `choreograph`, `motion-design` (`lottiefiles/motion-design-skill`), `vercel-react-view-transitions`, and `motionmaxxing` (for hero kinetic moments). Verify 60/120fps smoothness with `animation-performance` and `fix-layout-shift`.
+   - **Dial Down (Levels 1–2)**: Load on demand `remove-animations` and tighten transitions to crisp 100–150ms utility feedback or instant state swaps.
+
+---
+
+## Stage 6 — Optional Product Brief Showcase (`cinetic`)
+
+Once the UI design and motion calibration are complete, ask *(Interactive Mode)*:
+> *"Would you like to create a **Product Brief Showcase** to present the product's design, features, and user flows — as an **interactive brief page**, a **Cinetic launch walkthrough film**, or both?"*
+
+If the user says **yes** (see [`references/product-brief-cinetic.md`](references/product-brief-cinetic.md)):
+1. Check whether `cinetic` (`Leonxlnx/cinetic`) is installed (`~/.agents/skills/cinetic/SKILL.md`). If missing, offer:
+   ```bash
+   npx --yes skills add Leonxlnx/cinetic -g -y --full-depth -s cinetic
+   ```
+2. Load `cinetic` (and `writing-guidelines` if installed) on demand.
+3. Build the requested deliverable:
+   - **Interactive Product Brief**: A cohesive narrative page combining the problem/value brief, live touchable A2UI feature surfaces, interactive theme/font/motion toggles, and architecture/catalog summary.
+   - **Cinetic Launch / Brief Film**: A Remotion 4 project using the exact finalized palette, fonts, and product UI surfaces—structured around a clear user story, 0.8–2.2s beat pacing, carried transitions, and real feature interactions.
+
+---
+
+## Reference Files & Templates
+
+- [`references/domain-color-and-anti-slop.md`](references/domain-color-and-anti-slop.md) — Product-aligned color psychology, anti-AI-slop rules, and touch/craft geometry.
+- [`references/a2ui-vibe-showcases.md`](references/a2ui-vibe-showcases.md) — Spec for building 3–5 single-page A2UI showcases and composable multi-theme tokens.
+- [`references/designer-debate-protocol.md`](references/designer-debate-protocol.md) — Prompts and synthesis workflow for 2+ Designer Subagents (Interactive vs. Automatic Mode).
+- [`references/motion-dial-calibration.md`](references/motion-dial-calibration.md) — Concrete specs for Motion Levels 1–5 and on-demand motion skill mapping.
+- [`references/product-brief-cinetic.md`](references/product-brief-cinetic.md) — Turning finalized designs into an interactive brief or `Leonxlnx/cinetic` launch film.
+- [`references/gemini-gem-prompt.md`](references/gemini-gem-prompt.md) — Standalone copy-paste system prompt for a custom Gemini Gem / design bot.
+- [`templates/vibe-lab-harness.html`](templates/vibe-lab-harness.html) — Single-file interactive switcher & live token/theme/font/motion mixer shell.
+
+---
+
+<a id="design-linked-skills"></a>
+
+> **Sub-Skill Identity:** `design-linked-skills`  
+> **Source File:** [`skills/design/linked-skills/README.md`](skills/design/linked-skills/README.md)  
+> **Description:** Directory of linked UI, anti-slop, A2UI, brand-system, motion, Cinetic, and suggested companion skills for on-demand loading or npx installation.  
+
+# Linked Design, Motion & Product-Brief Skills
+
+On-demand skill directory for [`skills/design/SKILL.md`](../SKILL.md) and [`skills/design/product-design-studio/SKILL.md`](../product-design-studio/SKILL.md).
+
+## Loading Rule
+
+- **Do not read every skill into context.** Pick only the 1–3 skills needed for the active stage.
+- If a skill's `SKILL.md` is present in `~/.agents/skills/<install-name>/SKILL.md`, load it on demand or ask the user if they want it loaded.
+- If it is missing, suggest installing it with the `npx` command in the table below (or run `../scripts/check-or-install-design-skills.sh install <id>`).
+
+---
+
+## 1. Agent UI Protocol
+
+| Skill Card | Upstream Repo | Installed Skill Name(s) | Optional `npx` Install Command | When to Load / Suggest |
+|---|---|---|---|---|
+| [`a2ui.md`](a2ui.md) | [a2ui-project/a2ui](https://github.com/a2ui-project/a2ui) | `a2ui`, `a2ui-migration` | `npx --yes skills add a2ui-project/a2ui -g --full-depth -s a2ui a2ui-migration -y` | Designing or building declarative agent-driven surfaces rendered with native trusted components (React, Lit, Angular, Flutter, SwiftUI, Jetpack Compose). |
+
+---
+
+## 2. Core UI, Anti-Slop & Brand Direction Skills
+
+| Skill Card | Upstream Repo / Site | Installed Skill Name(s) | Optional `npx` Install Command | When to Load / Suggest |
+|---|---|---|---|---|
+| [`unslop.md`](unslop.md) | [heydamir/unslop](https://github.com/heydamir/unslop) | `unslop` | `npx --yes skills add heydamir/unslop -g -y --full-depth -s unslop` | Redlining vibecoded/AI-looking screens; enforcing *"one bright element, quiet chrome"* and product-authentic visuals. |
+| [`taste-skill.md`](taste-skill.md) | [Leonxlnx/taste-skill](https://github.com/leonxlnx/taste-skill) | `design-taste-frontend` (+ local variants: `minimalist-ui`, `high-end-visual-design`, `industrial-brutalist-ui`, `stitch-design-taste`, `redesign-existing-projects`) | `npx --yes skills add Leonxlnx/taste-skill -g -y` | Dealing researched art directions (`scripts/draw.mjs`) and checking live browser DOM against slop rules (`scripts/inspect.mjs`). |
+| [`antislop-ui.md`](antislop-ui.md) | [Vanszs/AntiSlopUI](https://github.com/Vanszs/AntiSlopUI) | `antislop-design` | `npx --yes skills add Vanszs/AntiSlopUI -g -y --full-depth -s antislop-design` | Deterministic P0 AI-slop ban filter (gradients, Inter-only defaults, fake stats, emoji icons), CSV palette/type research, and `references/animation.md` motion rules. |
+| [`emil-kowalski-skills.md`](emil-kowalski-skills.md) | [emilkowalski/skills](https://github.com/emilkowalski/skills) | `emil-design-eng`, `gestures`, `pick-ui-library`, `fix-layout-shift`, `learn-taste`, `break-ui` (+ optional mobile: `mobile-native`, `apple-design`) | `npx --yes skills add emilkowalski/skills -g -y --full-depth -s emil-design-eng gestures pick-ui-library fix-layout-shift learn-taste break-ui` | Linear/Vercel-caliber tactile component feel, touch gestures, spring physics, and layout stability. |
+| [`vercel-web-and-suggested-skills.md`](vercel-web-and-suggested-skills.md) | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines) | `web-design-guidelines` | `npx --yes skills add vercel-labs/agent-skills -g -y --full-depth -s web-design-guidelines` | Auditing accessibility, focus states, touch hit targets, keyboard navigation, and form ergonomics. |
+| [`awesome-design-md.md`](awesome-design-md.md) | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md/tree/main) | *(Fetched per brand via script)* | `../scripts/fetch-brand-design-md.sh list` / `fetch <brand>` | Grounding a prototype or multi-theme token set in one of 134 analyzed real-world brand `DESIGN.md` systems. |
+| [`impeccable.md`](impeccable.md) | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) · [impeccable.style](https://impeccable.style/#language) | `impeccable` | `npx --yes skills add pbakaus/impeccable -g -y --full-depth -s impeccable` *(or project-local `npx impeccable install`)* | Explicit design steering vocabulary (`bolder`, `quieter`, `delight`, `polish`, `critique`, `audit`) + 62-rule slop check. |
+| [`make-interfaces-feel-better.md`](make-interfaces-feel-better.md) | [jakubkrehel/make-interfaces-feel-better](https://github.com/jakubkrehel/make-interfaces-feel-better) | `make-interfaces-feel-better` | `npx --yes skills add jakubkrehel/make-interfaces-feel-better -g -y --full-depth -s make-interfaces-feel-better` | Micro-craft pass: concentric border radii, optical alignment, layered transparent shadows vs structural borders, `tabular-nums`, hit areas. |
+
+---
+
+## 3. Motion & Transition Calibration Skills
+
+| Skill Card | Upstream Repo | Installed Skill Name(s) | Optional `npx` Install Command | When to Load / Suggest |
+|---|---|---|---|---|
+| [`emil-kowalski-skills.md`](emil-kowalski-skills.md) | [emilkowalski/skills](https://github.com/emilkowalski/skills) | `animate`, `choreograph`, `animation-vocabulary`, `animation-performance`, `find-animation-opportunities`, `improve-animations`, `remove-animations`, `review-animations`, `animate-expo` | `npx --yes skills add emilkowalski/skills -g -y --full-depth -s animate choreograph animation-vocabulary animation-performance find-animation-opportunities improve-animations remove-animations review-animations` | Dialing UI transitions **up** (`choreograph`, `animate`, `improve-animations`) or **down** (`remove-animations`), and auditing 60/120fps performance. |
+| [`lottie-motion-design.md`](lottie-motion-design.md) | [lottiefiles/motion-design-skill](https://github.com/lottiefiles/motion-design-skill) | `motion-design` | `npx --yes skills add lottiefiles/motion-design-skill -g -y --full-depth -s motion-design` | Timing, easing curves, 1/3 stagger rule, Disney principles adapted for UI, and brand motion personality archetypes. |
+| [`motionmaxxing.md`](motionmaxxing.md) | [Tejashmakwana/motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) | `motionmaxxing` | `npx --yes skills add Tejashmakwana/motionmaxxing -g -y --full-depth -s motionmaxxing` | High-ambition GSAP kinetic choreography, promo stings, and measured frame-accurate motion sequences. |
+| [`antislop-ui.md`](antislop-ui.md) | [Vanszs/AntiSlopUI](https://github.com/Vanszs/AntiSlopUI) | `antislop-design` (`references/animation.md`) | `npx --yes skills add Vanszs/AntiSlopUI -g -y --full-depth -s antislop-design` | Preventing gratuitous pulsing, floating blobs, and non-composited layout animations. |
+
+---
+
+## 4. Product Brief & Launch Showcase Skill
+
+| Skill Card | Upstream Repo | Installed Skill Name(s) | Optional `npx` Install Command | When to Load / Suggest |
+|---|---|---|---|---|
+| [`cinetic.md`](cinetic.md) | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | `cinetic` | `npx --yes skills add Leonxlnx/cinetic -g -y --full-depth -s cinetic` | Directing and rendering a story-driven Remotion 4 product launch / brief film after the user approves the UI design and requests a showcase. |
+
+---
+
+## 5. Suggested Additional & Internal Companion Skills
+
+| Skill Card | Source | Installed Skill Name(s) | Optional `npx` Install Command | Why Suggested |
+|---|---|---|---|---|
+| [`vercel-web-and-suggested-skills.md`](vercel-web-and-suggested-skills.md) | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | `vercel-react-view-transitions`, `writing-guidelines`, `composition-patterns` | `npx --yes skills add vercel-labs/agent-skills -g -y --full-depth -s vercel-react-view-transitions writing-guidelines composition-patterns` | Native View Transitions API for shared-element A2UI state morphs; human microcopy rules that strip AI clichés; clean compound component APIs. |
+| [`suggested-companion-skills.md`](suggested-companion-skills.md) | `derek-agent-skills` (internal) & `android/skills` | `interaction-driven-animation`, `adaptive-ui-checklist`, `adaptive`, `edge-to-edge`, `styles` | `npx --yes skills add android/skills -g --full-depth -y` *(internal skills are already in this repo)* | 1:1 finger/scroll gesture tracking with velocity springs, thumb-zone & foldable ergonomics, and edge-to-edge mobile polish. |
+| [`suggested-companion-skills.md`](suggested-companion-skills.md) | [anthropics/skills](https://github.com/anthropics/skills) | `frontend-design` | `npx --yes skills add anthropics/skills -g -y --skill frontend-design` | Optional supplementary reference for bold editorial web compositions when brainstorming extra vibe prototypes. |
+
+
+---
+
 <a id="ui-design-skills"></a>
 
 > **Sub-Skill Identity:** `ui-design-skills`  
@@ -1328,6 +1613,8 @@ An explicit instruction from the user for a particular animation takes precedenc
 # UI design skills (`/derek-skills:ui-design-skills`)
 
 Load **only the skill(s) that match the task**; do not read all of them. If a skill below is not installed, offer its install line (section 5) instead of improvising its rules from memory. These are suggestions: pick other good skills when the task calls for it and say why.
+
+> **Designing a proposed product from features & functionalities?** Use [`skills/design/product-design-studio/SKILL.md`](../design/product-design-studio/SKILL.md) (and [`skills/design/linked-skills/README.md`](../design/linked-skills/README.md)) for 3–5 single-page A2UI vibe showcases, product-aligned color palettes, mix-and-match multi-theming, and 2+ designer agent debates.
 
 ## 1. Pick by task
 

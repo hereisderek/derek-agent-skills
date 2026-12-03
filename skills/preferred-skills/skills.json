@@ -51,5 +51,16 @@
     "installCommand": "npx --yes skills add heydamir/unslop -g -y --full-depth -s unslop && npx --yes skills add Vanszs/AntiSlopUI -g -y --full-depth -s antislop-design && npx --yes skills add pbakaus/impeccable -g -y --full-depth -s impeccable && npx --yes skills add jakubkrehel/make-interfaces-feel-better -g -y --full-depth -s make-interfaces-feel-better && npx --yes skills add vercel-labs/agent-skills -g -y --full-depth -s web-design-guidelines vercel-react-view-transitions && npx --yes skills add emilkowalski/skills -g -y --full-depth -s animate animation-performance animation-vocabulary break-ui choreograph emil-design-eng find-animation-opportunities fix-layout-shift gestures improve-animations learn-taste pick-ui-library remove-animations review-animations && npx --yes skills add lottiefiles/motion-design-skill -g -y --full-depth -s motion-design && npx --yes skills add Tejashmakwana/motionmaxxing -g -y --full-depth -s motionmaxxing && npx --yes skills add Leonxlnx/cinetic -g -y --full-depth -s cinetic",
     "checkPath": "~/.agents/skills/unslop",
     "checkCommand": "test -d ~/.agents/skills/impeccable && test -d ~/.agents/skills/choreograph"
+  },
+  {
+    "id": "ui-design-suggested-extras",
+    "name": "UI & Copy Suggested Extras (Vercel & Emil Mobile)",
+    "description": "Optional companion skills linked in skills/design/linked-skills: writing-guidelines, composition-patterns, mobile-native, apple-design, animate-expo.",
+    "repo": "https://github.com/hereisderek/derek-agent-skills/tree/master/skills/design/linked-skills",
+    "npm": "npx --yes skills add vercel-labs/agent-skills -g -y --full-depth -s vercel-react-view-transitions writing-guidelines composition-patterns && npx --yes skills add emilkowalski/skills -g -y --full-depth -s mobile-native apple-design animate-expo",
+    "installType": "skills-cli",
+    "installCommand": "npx --yes skills add vercel-labs/agent-skills -g -y --full-depth -s vercel-react-view-transitions writing-guidelines composition-patterns && npx --yes skills add emilkowalski/skills -g -y --full-depth -s mobile-native apple-design animate-expo",
+    "checkPath": "~/.agents/skills/writing-guidelines",
+    "checkCommand": "test -d ~/.agents/skills/writing-guidelines && test -d ~/.agents/skills/mobile-native"
   }
 ]
