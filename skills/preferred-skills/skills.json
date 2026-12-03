@@ -30,5 +30,15 @@
     "installCommand": "npx --yes skills add android/skills -g --full-depth -y",
     "checkPath": "~/.agents/skills/adaptive",
     "checkCommand": "grep -q 'android/skills' ~/.agents/.skill-lock.json 2>/dev/null || test -d ~/.agents/skills/adaptive"
+  },
+  {
+    "id": "a2ui",
+    "name": "A2UI (a2ui-project)",
+    "description": "Agent-to-User Interface protocol: agents stream UI as data, apps render with native components (a2ui + a2ui-migration skills; triage-bot skipped).",
+    "repo": "https://github.com/a2ui-project/a2ui",
+    "npm": "npx --yes skills add a2ui-project/a2ui -g --full-depth -s a2ui a2ui-migration -y",
+    "installType": "skills-cli",
+    "installCommand": "npx --yes skills add a2ui-project/a2ui -g --full-depth -s a2ui a2ui-migration -y",
+    "checkPath": "~/.agents/skills/a2ui"
   }
 ]

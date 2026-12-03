@@ -14,6 +14,7 @@ This skill manages Derek's preferred agent skills, tracking their repositories, 
 | **OpenSpec (Fission-AI)** | [Fission-AI/openspec](https://github.com/Fission-AI/openspec) | `npm install -g @fission-ai/openspec@latest` | Spec-driven development (SDD) for AI coding assistants (`/opsx:explore`, `/opsx:propose`, `/opsx:archive`) |
 | **Android CLI (Google)** | [android/skills](https://github.com/android/skills) | `npx --yes skills add android/skills -g --skill android-cli -y` | Official Android CLI skill for device layout inspection, screenshots, UI testing, and emulator control |
 | **android/skills (The Full Suite)** | [android/skills](https://github.com/android/skills) | `npx --yes skills add android/skills -g --full-depth -y` | Google's complete official suite of 21+ Android & KMP skills (adaptive, camerax, compose, navigation-3, testing-setup, r8-analyzer, edge-to-edge, wear-compose, etc.) |
+| **A2UI (a2ui-project)** | [a2ui-project/a2ui](https://github.com/a2ui-project/a2ui) | `npx --yes skills add a2ui-project/a2ui -g --full-depth -s a2ui a2ui-migration -y` | Agent-generated UI protocol (generative UI on Flutter/Angular/Lit/native) and SDK/protocol migration guides |
 
 ## Usage Commands
 
