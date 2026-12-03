@@ -28,6 +28,7 @@ derek-agent-skills/
 │   ├── android-design-gallery-and-signing.md
 │   ├── android.md
 │   ├── interaction-driven-animation.md
+│   ├── design.md
 │   ├── ui-design-skills.md
 │   ├── multi-agent-orchestration.md
 │   ├── pl-coding-skills-bundle.md

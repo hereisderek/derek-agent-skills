@@ -46,7 +46,7 @@ description: >-
 - [Adaptive UI checklist](#adaptive-ui-checklist) (`/derek-skills:adaptive-ui-checklist`) — Checklist for writing or changing any UI (Jetpack Compose or Compose Multiplatform, SwiftUI or UIKit, web) so it works on every...
 - [Android Design System, Component Gallery, Dummy Data & Signing](#android-design-gallery-and-signing) (`/derek-skills:android-design-gallery-and-signing`) — Enforce Android design language and window insets (status bar, display cutout, bottom navigation bar, multi-density/resolution ...
 - [Interaction-driven animation](#interaction-driven-animation) (`/derek-skills:interaction-driven-animation`) — Make animations that a user triggers by touching, dragging, scrolling or swiping follow the input exactly, and only continue on...
-- [UI design skills (`/derek-skills:ui-design-skills`)](#ui-design-skills) (`/derek-skills:ui-design-skills`) — Curated UI, visual design and motion skills and when to use each. Use for any task that designs, redesigns, polishes or reviews...
+- [UI design skills (`/derek-agent-skills:design`, `/derek-skills:design`, `/derek-skills:ui-design-skills`)](#ui-design-skills) (`/derek-skills:ui-design-skills`) — Triggered by `/derek-agent-skills:design`, `/derek-skills:design`, `/derek-skills:ui-design-skills`, "design skills" or "ui ski...
 ### Part 4: Philipp Lackner (PL) Architecture Bundle
 
 - [Philipp Lackner Coding Skills Bundle (`PL Coding Skills Bundle`)](#pl-coding-skills-bundle) (`/derek-skills:pl-coding-skills-bundle`) — Philipp Lackner's (PL) opinionated Android and Kotlin Multiplatform (KMP) architecture and coding skills bundle. Covers foundat...
@@ -118,7 +118,7 @@ When invoked via **"load derek agent skill"**, **"load derek agent skills"**, **
 | **Mobile & KMP** | `/derek-skills:adaptive-ui-checklist` | Window size classes, foldables, hinges, and dual-pane ergonomics | [`skills/adaptive-ui-checklist/SKILL.md`](skills/adaptive-ui-checklist/SKILL.md) |
 | **Mobile & KMP** | `/derek-skills:android-design-gallery-and-signing` | Material 3 component catalog and release keystore signing safety | [`skills/android-design-gallery-and-signing/SKILL.md`](skills/android-design-gallery-and-signing/SKILL.md) |
 | **Animation** | `/derek-skills:interaction-driven-animation` | 1:1 gesture tracking, physics springs, and momentum flings | [`skills/interaction-driven-animation/SKILL.md`](skills/interaction-driven-animation/SKILL.md) |
-| **Design & UI** | `/derek-skills:ui-design-skills` | Which UI/design/motion skill to use (unslop, impeccable, taste, Emil Kowalski, web-design-guidelines, motion-design); asks to dial motion up/down and offers a Cinetic product brief | [`skills/ui-design-skills/SKILL.md`](skills/ui-design-skills/SKILL.md) |
+| **Design & UI** | `/derek-agent-skills:design` (alias `/derek-skills:design`, `/derek-skills:ui-design-skills`) | Which UI/design/motion skill to use (unslop, impeccable, taste, Emil Kowalski, web-design-guidelines, motion-design); asks to dial motion up/down and offers a Cinetic product brief | [`skills/ui-design-skills/SKILL.md`](skills/ui-design-skills/SKILL.md) |
 | **Architecture** | `/derek-skills:pl-coding-skills-bundle` | Philipp Lackner 21-skill architecture bundle (Compose, MVI, Koin, navigation, error handling, testing) | [`skills/PL Coding Skills Bundle/SKILL.md`](skills/PL%20Coding%20Skills%20Bundle/SKILL.md) |
 | **Infrastructure** | `/derek-skills:docker-hosts` | Execute Docker/Podman workloads on container LXCs (`docker-lxc` 2028, `podman-lxc` 2029), portbridge, and Caddy reverse proxy | [`skills/docker-hosts/SKILL.md`](skills/docker-hosts/SKILL.md) |
 
@@ -142,7 +142,7 @@ When loaded in a project directory, inspect the workspace and proactively sugges
 
 ### C. UI, Design and Animation Work
 - **Detection**: a UI framework in `package.json` (react, next, vue, svelte, astro, tailwind), `index.html`, Compose/SwiftUI UI, or a request about design, redesign, landing pages, animation or generic-looking UI.
-- **Suggestions**: load `skills/ui-design-skills/SKILL.md` and suggest the one or two matching skills (e.g. `unslop` to fix AI-looking UI, `impeccable` or `design-taste-frontend` for direction, `web-design-guidelines` to review, `emilkowalski/skills` and `motion-design` for animation). After the first design ask whether to dial motion up or down; when it works, ask whether to make a Cinetic product brief. If a suggested skill is missing, offer `preferred-skills install ui-design-skills`.
+- **Suggestions**: (also the target of `/derek-agent-skills:design`) load `skills/ui-design-skills/SKILL.md` and suggest the one or two matching skills (e.g. `unslop` to fix AI-looking UI, `impeccable` or `design-taste-frontend` for direction, `web-design-guidelines` to review, `emilkowalski/skills` and `motion-design` for animation). After the first design ask whether to dial motion up or down; when it works, ask whether to make a Cinetic product brief. If a suggested skill is missing, offer `preferred-skills install ui-design-skills`.
 
 ---
 
@@ -1323,9 +1323,11 @@ An explicit instruction from the user for a particular animation takes precedenc
 > **Sub-Skill Identity:** `ui-design-skills`  
 > **Command:** `/derek-skills:ui-design-skills`  
 > **Source File:** [`skills/ui-design-skills/SKILL.md`](skills/ui-design-skills/SKILL.md)  
-> **Description:** Curated UI, visual design and motion skills and when to use each. Use for any task that designs, redesigns, polishes or reviews a user interface (web, mobile, landing page, dashboard), adds animation or transitions, or fixes "AI-looking" generic UI; also when the user asks which design skill to use. Routes to unslop, impeccable, taste-skill, AntiSlopUI, emilkowalski/skills, web-design-guidelines, make-interfaces-feel-better, motion-design and awesome-design-md, and says when to offer the motion dial and a Cinetic product-brief film.  
+> **Description:** Triggered by `/derek-agent-skills:design`, `/derek-skills:design`, `/derek-skills:ui-design-skills`, "design skills" or "ui skills". Curated UI, visual design and motion skills and when to use each. Use for any task that designs, redesigns, polishes or reviews a user interface (web, mobile, landing page, dashboard), adds animation or transitions, or fixes "AI-looking" generic UI; also when the user asks which design skill to use. Routes to unslop, impeccable, taste-skill, AntiSlopUI, emilkowalski/skills, web-design-guidelines, make-interfaces-feel-better, motion-design and awesome-design-md, and says when to offer the motion dial and a Cinetic product-brief film.  
 
-# UI design skills (`/derek-skills:ui-design-skills`)
+# UI design skills (`/derek-agent-skills:design`, `/derek-skills:design`, `/derek-skills:ui-design-skills`)
+
+Trigger words: `/derek-agent-skills:design` (also `/derek-skills:design`), `/derek-skills:ui-design-skills`, "design skills", "ui skills". When invoked by one of these, start at section 1 and ask what is being designed.
 
 Load **only the skill(s) that match the task**; do not read all of them. If a skill below is not installed, offer its install line (section 5) instead of improvising its rules from memory. These are suggestions: pick other good skills when the task calls for it and say why.
 

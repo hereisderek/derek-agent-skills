@@ -22,7 +22,7 @@ Built to be loadable either as an individual skill, full bundle, or as a plugin 
 | `/derek-agent-skills:adaptive-ui-checklist` | Window size classes, foldables, and adaptive layouts | `skills/adaptive-ui-checklist/` |
 | `/derek-agent-skills:android-design-gallery-and-signing` | Material 3 component gallery & keystore safety | `skills/android-design-gallery-and-signing/` |
 | `/derek-agent-skills:interaction-driven-animation` | 1:1 gesture tracking & momentum flings | `skills/interaction-driven-animation/` |
-| `/derek-agent-skills:ui-design-skills` | UI, design & motion skills guide (unslop, impeccable, taste, Emil Kowalski, motion-design, Cinetic) | `skills/ui-design-skills/` |
+| `/derek-agent-skills:design` (alias `ui-design-skills`) | UI, design & motion skills guide (unslop, impeccable, taste, Emil Kowalski, motion-design, Cinetic) | `skills/ui-design-skills/` |
 | `/derek-agent-skills:pl-coding-skills-bundle` | Philipp Lackner Android & KMP architecture and coding bundle | `skills/PL Coding Skills Bundle/` |
 
 ---
