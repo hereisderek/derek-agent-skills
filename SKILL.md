@@ -7,6 +7,12 @@ description: Overview catalog and on-demand router for Derek's agent skills suit
 
 Modular suite of engineering skills, infrastructure directories, and preferred tools for AI agents.
 
+> **Online Access & Always-Updated Upstream:**  
+> - **Repository:** https://github.com/hereisderek/derek-agent-skills  
+> - **Online Router (`SKILL.md`):** [GitHub](https://github.com/hereisderek/derek-agent-skills/blob/master/SKILL.md) | [Raw](https://raw.githubusercontent.com/hereisderek/derek-agent-skills/master/SKILL.md)  
+> - **Online Consolidated Edition (`SKILL.merged.md`):** [GitHub](https://github.com/hereisderek/derek-agent-skills/blob/master/SKILL.merged.md) | [Raw](https://raw.githubusercontent.com/hereisderek/derek-agent-skills/master/SKILL.merged.md)  
+> - **Outdated Local Copy:** Whenever the local copy appears outdated or is missing sub-skills, fetch or pull the latest version directly from the online repository above.
+
 ---
 
 ## 1. Low-Context / On-Demand Loading Protocol

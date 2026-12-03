@@ -314,6 +314,12 @@ def main():
     lines.append("> Merges all 32 engineering skills, infrastructure guides, and architecture references within the `derek-agent-skills` repository into one comprehensive document.  ")
     lines.append("> Every sub-skill is included **100% unabridged** with all rules, code templates, scripts, tables, and workflows fully preserved.")
     lines.append("")
+    lines.append("> **Online Access & Always-Updated Upstream:**  ")
+    lines.append("> - **Repository:** https://github.com/hereisderek/derek-agent-skills  ")
+    lines.append("> - **Online Router (`SKILL.md`):** [GitHub](https://github.com/hereisderek/derek-agent-skills/blob/master/SKILL.md) | [Raw](https://raw.githubusercontent.com/hereisderek/derek-agent-skills/master/SKILL.md)  ")
+    lines.append("> - **Online Consolidated Edition (`SKILL.merged.md`):** [GitHub](https://github.com/hereisderek/derek-agent-skills/blob/master/SKILL.merged.md) | [Raw](https://raw.githubusercontent.com/hereisderek/derek-agent-skills/master/SKILL.merged.md)  ")
+    lines.append("> - **Outdated Local Copy:** Whenever the local copy appears outdated or is missing sub-skills, fetch or pull the latest version directly from the online repository above.")
+    lines.append("")
     lines.append("---")
     lines.append("")
 
