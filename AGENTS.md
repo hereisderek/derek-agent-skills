@@ -33,6 +33,7 @@ derek-agent-skills/
 │   ├── ui-design-skills.md
 │   ├── multi-agent-orchestration.md
 │   ├── pl-coding-skills-bundle.md
+│   ├── project-delivery.md
 │   ├── preferred-skills.md
 │   └── skills.md
 ├── skills/                           # Individual modular skill directories
@@ -43,6 +44,7 @@ derek-agent-skills/
 │   ├── design/                       # Design router, product-design-studio & linked-skills/
 │   ├── ui-design-skills/
 │   ├── multi-agent-orchestration/
+│   ├── project-delivery/
 │   ├── PL Coding Skills Bundle/      # Git submodule -> hereisderek/pl-coding-skills-bundle
 │   └── preferred-skills/             # Preferred skills manager & catalog
 └── scripts/                          # Operational & automation tooling
