@@ -30,6 +30,7 @@ When invoked via **"load derek agent skill"**, **"load derek agent skills"**, **
 | Category | Command / Sub-Skill | Purpose | Skill Path |
 |---|---|---|---|
 | **Workflow & Git** | `/derek-skills:worktree-workflow` | Feature development lifecycle with Worktrunk (`wt`), worktree isolation, and PR/merge gates | [`skills/worktree-workflow/SKILL.md`](skills/worktree-workflow/SKILL.md) |
+| **Workflow & Git** | `/derek-skills:project-delivery` | Ship one feature: branch, build, documents, pull request, Copilot review, validated fixes, with a subagent per stage | [`skills/project-delivery/SKILL.md`](skills/project-delivery/SKILL.md) |
 | **Workflow & Git** | `/derek-skills:release-cicd` | Semantic versioning, tag formatting, release workflows, and CI/CD policies | [`skills/release-cicd/SKILL.md`](skills/release-cicd/SKILL.md) |
 | **Utilities** | `/derek-skills:markdown-converter` | Convert files/documents to Markdown via Microsoft `markitdown` | [`skills/markdown-converter/SKILL.md`](skills/markdown-converter/SKILL.md) |
 | **Tool Management** | `/derek-skills:preferred-skills` | Curated skill package manager & sync CLI (`openspec`, `android/skills`, `android-cli`) | [`skills/preferred-skills/SKILL.md`](skills/preferred-skills/SKILL.md) |

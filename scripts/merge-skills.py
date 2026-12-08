@@ -30,6 +30,12 @@ SKILL_SPECS = [
     },
     {
         "category": "Part 1: Git & Workflow Automation",
+        "anchor": "project-delivery",
+        "file": "skills/project-delivery/SKILL.md",
+        "command": "/derek-skills:project-delivery",
+    },
+    {
+        "category": "Part 1: Git & Workflow Automation",
         "anchor": "release-cicd",
         "file": "skills/release-cicd/SKILL.md",
         "command": "/derek-skills:release-cicd",
