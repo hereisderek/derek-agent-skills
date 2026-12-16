@@ -44,7 +44,6 @@ When invoked via **"load derek agent skill"**, **"load derek agent skills"**, **
 | **Design & UI** | `/derek-skills:product-design-studio` | Design a proposed product from features: 3–5 single-page A2UI vibe showcases, multi-theme mixing, 2+ designer debate, motion dial & Cinetic brief | [`skills/design/product-design-studio/SKILL.md`](skills/design/product-design-studio/SKILL.md) |
 | **Design & UI** | `/derek-skills:ui-design-skills` | Quick task-to-skill lookup table for UI, anti-slop, animation, and Cinetic skills | [`skills/ui-design-skills/SKILL.md`](skills/ui-design-skills/SKILL.md) |
 | **Architecture** | `/derek-skills:pl-coding-skills-bundle` | Philipp Lackner 21-skill architecture bundle (Compose, MVI, Koin, navigation, error handling, testing) | [`skills/PL Coding Skills Bundle/SKILL.md`](skills/PL%20Coding%20Skills%20Bundle/SKILL.md) |
-| **Infrastructure** | `/derek-skills:docker-hosts` | Execute Docker/Podman workloads on container LXCs (`docker-lxc` 2028, `podman-lxc` 2029), portbridge, and Caddy reverse proxy | [`skills/docker-hosts/SKILL.md`](skills/docker-hosts/SKILL.md) |
 
 ---
 

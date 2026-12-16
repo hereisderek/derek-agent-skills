@@ -10,6 +10,12 @@ Operational instructions, conventions, and maintenance guide for AI agents worki
 - **Claude Code**: Loaded as a plugin with namespaced commands (`/derek-agent-skills:<category>` / `/derek-skills:<category>`) via `plugin.json` and `commands/`.
 - **Universal Agent Ecosystem** (Antigravity, Codex, Gemini CLI, Agent Kit): Loaded canonically via `~/.agents/skills/derek-agent-skills` (with `derek-skills` backward-compatibility symlink) pointing to this repository.
 
+### 1.1 What belongs here and what does not
+
+- **Here:** reusable agent skills and general agent behaviour that is not tied to one machine, such as multi-agent orchestration (including `references/idle-agent-cleanup.md`, the cold-agent cleanup procedure), Android/KMP, design, worktree-workflow, release-cicd, markdown-converter.
+- **Not here:** facts about Derek's own machines and servers (LXCs, hosts, ports, per-machine setup), and global always-loaded rules. Those live in [machine-kit-skill](https://github.com/hereisderek/machine-kit-skill), including the `docker-hosts` skill for LXCs 2028/2029.
+- Both repos are cloned on every machine and the agent LXC. There is no third "kit" repo; `agent-kit` was retired and its content split between these two.
+
 ---
 
 ## 2. Directory Structure

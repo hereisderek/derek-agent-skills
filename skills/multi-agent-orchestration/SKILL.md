@@ -7,6 +7,10 @@ description: Coordinate multi-agent engineering work in isolated git worktrees. 
 
 Coordinate multi-agent engineering workflows across parallel sub-agents operating in isolated git worktrees without branch collisions, resource contention, or unverified merges. This skill defines an orchestration protocol with pluggable verification hooks, compatible with **Orca**, **OpenSpec**, **AgentMemory**, and native CLI sub-agents.
 
+## Related
+
+- [Cleaning up cold agents](references/idle-agent-cleanup.md): when and how to stop idle agent processes to free memory, after saving a resumable handoff note.
+
 ## When to Use
 
 - Coordinating feature development, system refactors, component design, or companion backend/web services across parallel sub-agents

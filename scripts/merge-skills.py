@@ -59,12 +59,6 @@ SKILL_SPECS = [
         "file": "skills/multi-agent-orchestration/SKILL.md",
         "command": "/derek-skills:multi-agent-orchestration",
     },
-    {
-        "category": "Part 2: Tooling & Infrastructure",
-        "anchor": "docker-hosts",
-        "file": "skills/docker-hosts/SKILL.md",
-        "command": "/derek-skills:docker-hosts",
-    },
     # Part 3: Mobile, Device Testing & Animation
     {
         "category": "Part 3: Mobile, Device Testing & Animation",

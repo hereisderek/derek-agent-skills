@@ -11,7 +11,6 @@ Built to be loadable either as an individual skill, full bundle, or as a plugin 
 
 | Syntax | Description | Location |
 | --- | --- | --- |
-| `/derek-agent-skills:docker-hosts` | Docker/Podman runtime on LXCs 2028/2029, portbridge, and Caddy proxy | `skills/docker-hosts/` |
 | `/derek-agent-skills:worktree-workflow` | Feature development lifecycle with Worktrunk (`wt`) and branch isolation | `skills/worktree-workflow/` |
 | `/derek-agent-skills:project-delivery` | Feature delivery from branch to reviewed pull request (documents, Copilot review, validated fixes, subagent per stage) | `skills/project-delivery/` |
 | `/derek-agent-skills:release-cicd` | Semantic release policies, tag formatting, and CI/CD rules | `skills/release-cicd/` |
